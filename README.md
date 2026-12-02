@@ -114,27 +114,28 @@
     <td width="100%" valign="top">
       <h2>
         <a href="https://github.com/PostHog/posthog.com" target="_blank">PostHog/posthog.com</a>
-        <span style="font-size: 14px; font-weight: normal; color: #8b949e;">&nbsp;(Issue Triage)</span>
+        <span style="font-size: 14px; font-weight: normal; color: #8b949e;">&nbsp;(Bug Report &amp; Root-Cause Diagnosis)</span>
       </h2>
       <p>
         <img src="https://img.shields.io/badge/%E2%98%85_15k%2B_Stars-E3B341?style=flat-square&logo=github&logoColor=white" alt="15k+ Stars" />
-        <img src="https://img.shields.io/badge/Issue_%2323106-Triaged-2ea44f?style=flat-square" alt="Issue #23106 Triaged" />
+        <img src="https://img.shields.io/badge/Issue_%2323106-Fixed_in_%2323171-2ea44f?style=flat-square" alt="Issue #23106 Fixed in #23171" />
       </p>
       <p>
-        Diagnosed an interactive amCharts 5 globe hit-testing and drag-stuttering failure in Brave Browser caused by Shields canvas anti-fingerprinting (<code>getImageData</code> RGB perturbation) breaking exact color-map lookups. Submitted <a href="https://github.com/PostHog/posthog.com/pull/22200" target="_blank">#22200</a> and collaborated with maintainers to isolate <code>@amcharts/amcharts5</code> version-pinning constraints (<code>5.13.6</code> vs. <code>5.21.0</code> <code>SVGRenderer</code>), tracked in <a href="https://github.com/PostHog/posthog.com/issues/23106" target="_blank">#23106</a>.
+        Diagnosed a production hit-testing and drag-stuttering failure on PostHog's hiring globe in Brave Browser caused by Shields canvas anti-fingerprinting (<code>getImageData</code> RGB perturbation) breaking amCharts 5 color-map lookups. Reported in <a href="https://github.com/PostHog/posthog.com/pull/22200" target="_blank">#22200</a> and tracked in <a href="https://github.com/PostHog/posthog.com/issues/23106" target="_blank">#23106</a>, leading PostHog engineers to ship a fix in <a href="https://github.com/PostHog/posthog.com/pull/23171" target="_blank">#23171</a>.
       </p>
       <p>
         <a href="https://github.com/PostHog/posthog.com/issues/23106" target="_blank">GitHub Issue #23106</a>.
       </p>
       <h4><code>Browser Internals</code> <code>Canvas</code> <code>TypeScript</code></h4>
       <div align="right">
-        <div align="right">
         <a href="https://github.com/PostHog/posthog.com/issues/23106" target="_blank"><img src="https://cdn.simpleicons.org/speedtest/8b949e" width="18" alt="Issue #23106" /></a>&nbsp;
-        <a href="https://github.com/PostHog/posthog.com/pull/22200" target="_blank"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="PR #22200" /></a>
+        <a href="https://github.com/PostHog/posthog.com/pull/23171" target="_blank"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="PR #23171" /></a>
       </div>
     </td>
   </tr>
 </table>
+
+
 
 <!-- FUTURE:OPEN_SOURCE:END --> 
 
