@@ -166,7 +166,7 @@
   <br>
   <li>
     <img src="https://cdn.simpleicons.org/codeforces/1F8ACB" width="20" align="center" />&nbsp;
-    <b>Codeforces</b> -- Specialist (Max Rating: 1461)&nbsp;
+    <b>Codeforces</b> -- Specialist (Max Rating: 1507)&nbsp;
     <a href="https://codeforces.com/profile/Adree" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Icon_External_Link.svg" width="14" align="center" /></a>
   </li>
   <br>
